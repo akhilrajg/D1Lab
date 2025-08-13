@@ -1,0 +1,30 @@
+
+h1 {
+	color:green;
+	background-color:lightblue;
+	opacity: 0.2;
+	text-align: center;
+	text-decoration-line: overline underline;
+	text-decoration-color: purple;
+	text-shadow: 2px 2px 5px red;
+     }
+     
+body {
+	background-image: url("cse-banner.jpg");
+	background-repeat: cover;
+     }
+
+p {
+	color:red;
+	background-color:yellow;
+  }
+  
+img {
+	border-radius: 20px;
+	width:150px;
+} 
+  
+  
+  
+  
+		
